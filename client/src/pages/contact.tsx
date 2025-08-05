@@ -262,7 +262,7 @@ const Contact = () => {
                     </div>
                     <div className="flex justify-between">
                       <span className="text-gray-700">Sunday</span>
-                      <span className="text-gray-500">Closed</span>
+                      <span className="text-gray-900 font-medium">9:00 AM - 4:00 PM</span>
                     </div>
                   </div>
                   <div className="mt-6 p-4 bg-brand-pink-50 rounded-lg">
