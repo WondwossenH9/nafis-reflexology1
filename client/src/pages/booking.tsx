@@ -114,7 +114,6 @@ const Booking = () => {
           </div>
         </div>
       </section>
-
       {/* Booking Form */}
       <section className="py-20">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -321,7 +320,7 @@ const Booking = () => {
                     </div>
                     <div className="flex justify-between">
                       <span>Sunday</span>
-                      <span>Closed</span>
+                      <span>9:00 AM - 4:00 PM</span>
                     </div>
                   </div>
                 </CardContent>
