@@ -90,6 +90,7 @@ const BlogPostPage = () => {
               src={post.imageUrl}
               alt={post.title}
               className="w-full h-64 md:h-96 object-cover"
+              loading="lazy"
             />
             
             <CardContent className="p-8 md:p-12">

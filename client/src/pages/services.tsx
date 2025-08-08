@@ -115,6 +115,7 @@ const Services = () => {
                   src={service.imageUrl}
                   alt={service.name}
                   className="w-full h-48 object-cover"
+                  loading="lazy"
                 />
                 <CardContent className="p-6">
                   <div className="flex justify-between items-start mb-4">
@@ -329,9 +330,11 @@ const Services = () => {
             Perfect for birthdays, holidays, or any special occasion. Our gift
             certificates never expire.
           </p>
-          <Button className="bg-white text-brand-pink-600 hover:bg-gray-100 px-8 py-3 rounded-full font-semibold">
-            Purchase Gift Certificate
-          </Button>
+          <Link href="/shop#gift-cards">
+            <Button className="bg-white text-brand-pink-600 hover:bg-gray-100 px-8 py-3 rounded-full font-semibold">
+              Purchase Gift Certificate
+            </Button>
+          </Link>
         </div>
       </section>
 

@@ -24,7 +24,8 @@ import {
   Facebook, 
   Instagram, 
   Youtube,
-  Send
+  Send,
+  MessageCircle
 } from "lucide-react";
 
 const Contact = () => {
@@ -360,6 +361,14 @@ const Contact = () => {
                 >
                   <Mail className="mr-2 h-4 w-4" />
                   Email Us
+                </Button>
+                <Button 
+                  variant="outline"
+                  className="border-green-600 text-green-600 hover:bg-green-600 hover:text-white px-8 py-3 rounded-full font-semibold"
+                  onClick={() => window.open('https://wa.me/15551233668')}
+                >
+                  <MessageCircle className="mr-2 h-4 w-4" />
+                  WhatsApp
                 </Button>
               </div>
             </CardContent>

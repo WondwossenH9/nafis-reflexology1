@@ -15,6 +15,13 @@ import Testimonials from "@/pages/testimonials";
 import FAQ from "@/pages/faq";
 import Contact from "@/pages/contact";
 import NotFound from "@/pages/not-found";
+import Shop from "@/pages/shop";
+import Portal from "@/pages/portal";
+import Ebook from "@/pages/ebook";
+import NewsletterModal from "@/components/newsletter-modal";
+import LiveChat from "@/components/live-chat";
+import { I18nProvider } from "@/lib/i18n";
+import { AccessibilityProvider } from "@/hooks/use-accessibility";
 
 function Router() {
   return (
@@ -28,6 +35,9 @@ function Router() {
       <Route path="/testimonials" component={Testimonials} />
       <Route path="/faq" component={FAQ} />
       <Route path="/contact" component={Contact} />
+      <Route path="/shop" component={Shop} />
+      <Route path="/portal" component={Portal} />
+      <Route path="/ebook" component={Ebook} />
       <Route component={NotFound} />
     </Switch>
   );
@@ -36,16 +46,22 @@ function Router() {
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <div className="min-h-screen flex flex-col">
-          <Navigation />
-          <main className="flex-1">
-            <Router />
-          </main>
-          <Footer />
-        </div>
-        <Toaster />
-      </TooltipProvider>
+      <I18nProvider>
+        <AccessibilityProvider>
+          <TooltipProvider>
+            <div className="min-h-screen flex flex-col">
+              <Navigation />
+              <main className="flex-1">
+                <Router />
+              </main>
+              <Footer />
+            </div>
+            <NewsletterModal />
+            <LiveChat />
+            <Toaster />
+          </TooltipProvider>
+        </AccessibilityProvider>
+      </I18nProvider>
     </QueryClientProvider>
   );
 }

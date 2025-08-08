@@ -37,6 +37,15 @@ export interface IStorage {
   getTestimonials(): Promise<Testimonial[]>;
   getFeaturedTestimonials(): Promise<Testimonial[]>;
   createTestimonial(testimonial: InsertTestimonial): Promise<Testimonial>;
+
+  // Newsletter
+  getNewsletterSubscribers(): Promise<import("@shared/schema").NewsletterSubscriber[]>;
+  createNewsletterSubscriber(subscriber: import("@shared/schema").InsertNewsletterSubscriber): Promise<import("@shared/schema").NewsletterSubscriber>;
+
+  // Gift Certificates
+  getGiftCertificates(): Promise<import("@shared/schema").GiftCertificate[]>;
+  getGiftCertificateByCode(code: string): Promise<import("@shared/schema").GiftCertificate | undefined>;
+  createGiftCertificate(gift: import("@shared/schema").InsertGiftCertificate): Promise<import("@shared/schema").GiftCertificate>;
 }
 
 export class MemStorage implements IStorage {
@@ -45,6 +54,8 @@ export class MemStorage implements IStorage {
   private contactMessages: Map<string, ContactMessage>;
   private blogPosts: Map<string, BlogPost>;
   private testimonials: Map<string, Testimonial>;
+  private newsletterSubscribers: Map<string, import("@shared/schema").NewsletterSubscriber>;
+  private giftCertificates: Map<string, import("@shared/schema").GiftCertificate>;
 
   constructor() {
     this.users = new Map();
@@ -52,6 +63,8 @@ export class MemStorage implements IStorage {
     this.contactMessages = new Map();
     this.blogPosts = new Map();
     this.testimonials = new Map();
+    this.newsletterSubscribers = new Map();
+    this.giftCertificates = new Map();
     
     // Initialize with sample data
     this.initializeSampleData();
@@ -249,6 +262,49 @@ export class MemStorage implements IStorage {
     };
     this.testimonials.set(id, testimonial);
     return testimonial;
+  }
+
+  // Newsletter
+  async getNewsletterSubscribers(): Promise<import("@shared/schema").NewsletterSubscriber[]> {
+    return Array.from(this.newsletterSubscribers.values()).sort(
+      (a, b) => new Date(b.createdAt!).getTime() - new Date(a.createdAt!).getTime()
+    );
+  }
+
+  async createNewsletterSubscriber(subscriber: import("@shared/schema").InsertNewsletterSubscriber): Promise<import("@shared/schema").NewsletterSubscriber> {
+    const id = randomUUID();
+    const record: import("@shared/schema").NewsletterSubscriber = { ...subscriber, id, createdAt: new Date() };
+    this.newsletterSubscribers.set(id, record);
+    return record;
+  }
+
+  // Gift Certificates
+  async getGiftCertificates(): Promise<import("@shared/schema").GiftCertificate[]> {
+    return Array.from(this.giftCertificates.values()).sort(
+      (a, b) => new Date(b.createdAt!).getTime() - new Date(a.createdAt!).getTime()
+    );
+  }
+
+  async getGiftCertificateByCode(code: string): Promise<import("@shared/schema").GiftCertificate | undefined> {
+    return Array.from(this.giftCertificates.values()).find(g => g.code === code);
+    }
+
+  async createGiftCertificate(insertGift: import("@shared/schema").InsertGiftCertificate): Promise<import("@shared/schema").GiftCertificate> {
+    const id = randomUUID();
+    const code = insertGift.code && insertGift.code.trim().length > 0 ? insertGift.code : this.generateGiftCode();
+    const gift: import("@shared/schema").GiftCertificate = {
+      ...insertGift,
+      id,
+      code,
+      redeemed: false,
+      createdAt: new Date(),
+    } as any;
+    this.giftCertificates.set(id, gift);
+    return gift;
+  }
+
+  private generateGiftCode(): string {
+    return Math.random().toString(36).slice(2, 6).toUpperCase() + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
   }
 }
 

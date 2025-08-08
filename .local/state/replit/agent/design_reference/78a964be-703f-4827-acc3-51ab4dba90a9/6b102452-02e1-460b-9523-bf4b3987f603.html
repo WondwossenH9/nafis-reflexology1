@@ -1,0 +1,1026 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nafis Reflexology - Professional Foot Reflexology & Wellness</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#4A90A4',
+                            600: '#5BA3B8',
+                            700: '#0369a1',
+                        },
+                        secondary: {
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            500: '#D4B896',
+                            600: '#C8A882',
+                        },
+                        accent: {
+                            500: '#7FB069',
+                            600: '#65a30d',
+                        },
+                        coral: {
+                            500: '#E8A87C',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(74, 144, 164, 0.9) 0%, rgba(127, 176, 105, 0.8) 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 smooth-scroll">
+    
+    <!-- Navigation -->
+    <!-- @COMPONENT: Navigation [responsive menu with smooth scrolling] -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-serif font-bold text-primary-600">Nafis Reflexology</h1>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition-colors">Home</a>
+                        <a href="#about" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition-colors">About</a>
+                        <a href="#services" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition-colors">Services</a>
+                        <a href="#blog" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition-colors">Blog</a>
+                        <a href="#testimonials" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition-colors">Reviews</a>
+                        <a href="#contact" class="text-gray-700 hover:text-primary-600 px-3 py-2 text-sm font-medium transition-colors">Contact</a>
+                        <a href="#booking" class="bg-primary-600 text-white px-6 py-2 rounded-full text-sm font-medium hover:bg-primary-700 transition-all transform hover:scale-105">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" class="mobile-menu-button bg-primary-600 text-white p-2 rounded-md">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="text-gray-700 block px-3 py-2 text-base font-medium">Home</a>
+                <a href="#about" class="text-gray-700 block px-3 py-2 text-base font-medium">About</a>
+                <a href="#services" class="text-gray-700 block px-3 py-2 text-base font-medium">Services</a>
+                <a href="#blog" class="text-gray-700 block px-3 py-2 text-base font-medium">Blog</a>
+                <a href="#testimonials" class="text-gray-700 block px-3 py-2 text-base font-medium">Reviews</a>
+                <a href="#contact" class="text-gray-700 block px-3 py-2 text-base font-medium">Contact</a>
+                <a href="#booking" class="bg-primary-600 text-white block px-3 py-2 text-base font-medium rounded-md mx-3 mt-4">Book Now</a>
+            </div>
+        </div>
+    </nav>
+    <!-- @END_COMPONENT: Navigation -->
+
+    <!-- Hero Section -->
+    <!-- @COMPONENT: HeroSection [engaging landing area with CTA] -->
+    <section id="home" class="relative min-h-screen flex items-center">
+        <!-- Professional foot reflexology session in a serene spa setting -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080');"></div>
+        <div class="absolute inset-0 hero-gradient"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+            <div class="text-center text-white">
+                <h1 class="text-4xl md:text-6xl font-serif font-bold mb-6 fade-in">
+                    Relieve Stress & Improve Health with 
+                    <span class="text-secondary-200">Professional Foot Reflexology</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto leading-relaxed fade-in">
+                    Experience the ancient art of reflexology with modern techniques. Restore balance, reduce stress, and enhance your natural healing process.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center fade-in">
+                    <a href="#booking" class="bg-secondary-500 text-gray-800 px-8 py-4 rounded-full text-lg font-semibold hover:bg-secondary-600 transition-all transform hover:scale-105 shadow-lg">
+                        <i class="fas fa-calendar-alt mr-2"></i>Book Your Session
+                    </a>
+                    <a href="#about" class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-primary-600 transition-all">
+                        <i class="fas fa-info-circle mr-2"></i>Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: HeroSection -->
+
+    <!-- Benefits Overview -->
+    <!-- @COMPONENT: BenefitsSection [key benefits showcase] -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-800 mb-4">
+                    Why Choose Reflexology?
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Discover the science-backed benefits of this ancient healing practice
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- @MAP: benefits.map(benefit => ( -->
+                <div class="text-center p-6 rounded-xl bg-primary-50 hover:shadow-lg transition-all fade-in">
+                    <div class="bg-primary-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heart text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Stress Relief</h3>
+                    <p class="text-gray-600">Reduce cortisol levels and promote deep relaxation through targeted pressure points</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-xl bg-accent-50 hover:shadow-lg transition-all fade-in">
+                    <div class="bg-accent-500 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-heartbeat text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Better Circulation</h3>
+                    <p class="text-gray-600">Improve blood flow and lymphatic drainage throughout your entire body</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-xl bg-secondary-100 hover:shadow-lg transition-all fade-in">
+                    <div class="bg-secondary-600 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-leaf text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Natural Detox</h3>
+                    <p class="text-gray-600">Support your body's natural detoxification processes and boost immune function</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-xl bg-coral-100 hover:shadow-lg transition-all fade-in">
+                    <div class="bg-coral-500 text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-shield-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-gray-800 mb-3">Pain Reduction</h3>
+                    <p class="text-gray-600">Alleviate chronic pain, headaches, and muscle tension naturally</p>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: BenefitsSection -->
+
+    <!-- About Reflexology -->
+    <!-- @COMPONENT: AboutSection [educational content about reflexology] -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="fade-in">
+                    <!-- Close-up of professional reflexology treatment showing pressure point techniques -->
+                    <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" alt="Professional reflexology treatment" class="rounded-2xl shadow-2xl w-full h-auto" />
+                </div>
+                
+                <div class="fade-in">
+                    <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-800 mb-6">
+                        The Ancient Art of <span class="text-primary-600">Reflexology</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Reflexology is a therapeutic practice dating back over 5,000 years to ancient Egypt and China. This non-invasive treatment applies gentle pressure to specific reflex points on the feet that correspond to different organs and systems in the body.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Modern research supports what ancient practitioners knew intuitively - that stimulating these reflex points can promote healing, reduce stress, and restore the body's natural balance. Each session is tailored to your unique needs and health goals.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center">
+                            <div class="bg-primary-600 text-white w-8 h-8 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-sm"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">Certified by International Reflexology Association</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary-600 text-white w-8 h-8 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-sm"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">Over 8 years of professional experience</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary-600 text-white w-8 h-8 rounded-full flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-sm"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">Holistic approach combining ancient wisdom & modern techniques</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#services" class="inline-flex items-center bg-primary-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-primary-700 transition-all transform hover:scale-105">
+                        <i class="fas fa-spa mr-2"></i>
+                        Explore Our Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: AboutSection -->
+
+    <!-- Services Section -->
+    <!-- @COMPONENT: ServicesSection [detailed service offerings with pricing] -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-800 mb-4">
+                    Our <span class="text-primary-600">Services</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Choose from our range of specialized reflexology treatments designed to meet your wellness needs
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: services.map(service => ( -->
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-xl transition-all fade-in">
+                    <!-- Relaxing spa treatment room with professional reflexology setup -->
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" alt="Relaxation reflexology session" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Relaxation Session</h3>
+                            <span class="text-2xl font-bold text-primary-600">$85</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Perfect for stress relief and general wellness. Gentle pressure techniques to promote deep relaxation and restore balance.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="fas fa-clock mr-2"></i>
+                            <span>60 minutes</span>
+                        </div>
+                        <button class="w-full bg-primary-600 text-white py-3 rounded-lg font-semibold hover:bg-primary-700 transition-colors">
+                            Book This Service
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-xl transition-all fade-in">
+                    <!-- Deep tissue reflexology treatment for therapeutic benefits -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" alt="Deep tissue reflexology treatment" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Deep Tissue Therapy</h3>
+                            <span class="text-2xl font-bold text-primary-600">$105</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Intensive treatment for chronic pain and tension. Focused pressure techniques to address specific health concerns.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="fas fa-clock mr-2"></i>
+                            <span>75 minutes</span>
+                        </div>
+                        <button class="w-full bg-primary-600 text-white py-3 rounded-lg font-semibold hover:bg-primary-700 transition-colors">
+                            Book This Service
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-xl transition-all fade-in">
+                    <!-- Aromatherapy reflexology session with essential oils and candles -->
+                    <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" alt="Aromatherapy reflexology with essential oils" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-semibold text-gray-800">Meridian Balance</h3>
+                            <span class="text-2xl font-bold text-primary-600">$95</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Traditional Chinese medicine approach focusing on energy meridians to restore qi flow and promote healing.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="fas fa-clock mr-2"></i>
+                            <span>60 minutes</span>
+                        </div>
+                        <button class="w-full bg-primary-600 text-white py-3 rounded-lg font-semibold hover:bg-primary-700 transition-colors">
+                            Book This Service
+                        </button>
+                    </div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+            
+            <!-- Add-on Services -->
+            <div class="mt-16 fade-in">
+                <h3 class="text-2xl font-serif font-bold text-gray-800 text-center mb-8">Enhance Your Experience</h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="bg-gradient-to-br from-primary-50 to-primary-100 p-6 rounded-xl text-center">
+                        <i class="fas fa-leaf text-3xl text-primary-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800 mb-2">Aromatherapy</h4>
+                        <p class="text-sm text-gray-600 mb-3">Essential oils for enhanced relaxation</p>
+                        <span class="text-primary-600 font-bold">+$15</span>
+                    </div>
+                    <div class="bg-gradient-to-br from-accent-50 to-accent-100 p-6 rounded-xl text-center">
+                        <i class="fas fa-fire text-3xl text-accent-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800 mb-2">Hot Stone</h4>
+                        <p class="text-sm text-gray-600 mb-3">Warm stones for deeper muscle relaxation</p>
+                        <span class="text-accent-600 font-bold">+$25</span>
+                    </div>
+                    <div class="bg-gradient-to-br from-secondary-100 to-secondary-200 p-6 rounded-xl text-center">
+                        <i class="fas fa-snowflake text-3xl text-secondary-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800 mb-2">Cool Therapy</h4>
+                        <p class="text-sm text-gray-600 mb-3">Cooling treatment for inflammation</p>
+                        <span class="text-secondary-600 font-bold">+$20</span>
+                    </div>
+                    <div class="bg-gradient-to-br from-coral-100 to-coral-200 p-6 rounded-xl text-center">
+                        <i class="fas fa-music text-3xl text-coral-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800 mb-2">Sound Healing</h4>
+                        <p class="text-sm text-gray-600 mb-3">Tibetan bowls and nature sounds</p>
+                        <span class="text-coral-600 font-bold">+$30</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ServicesSection -->
+
+    <!-- Online Booking -->
+    <!-- @COMPONENT: BookingSection [appointment scheduling interface] -->
+    <section id="booking" class="py-20 bg-primary-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 fade-in">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-800 mb-4">
+                    Book Your <span class="text-primary-600">Appointment</span>
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Schedule your reflexology session online - it's quick and easy
+                </p>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-xl p-8 fade-in">
+                <!-- @FUNCTIONALITY: This booking form should integrate with Calendly or similar scheduling service -->
+                <form class="space-y-6" data-implementation="Integrate with booking API like Calendly/Acuity">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="Enter your full name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                            <input type="tel" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="(555) 123-4567">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Date</label>
+                            <input type="date" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Service Type</label>
+                            <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                                <option value="">Select a service</option>
+                                <option value="relaxation">Relaxation Session - $85</option>
+                                <option value="deep-tissue">Deep Tissue Therapy - $105</option>
+                                <option value="meridian">Meridian Balance - $95</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Time</label>
+                            <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                                <option value="">Select time</option>
+                                <option value="9:00">9:00 AM</option>
+                                <option value="10:30">10:30 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="1:30">1:30 PM</option>
+                                <option value="3:00">3:00 PM</option>
+                                <option value="4:30">4:30 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Add-ons (Optional)</label>
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <label class="flex items-center">
+                                <input type="checkbox" class="rounded border-gray-300 text-primary-600 focus:ring-primary-500 mr-3">
+                                <span class="text-sm text-gray-700">Aromatherapy (+$15)</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" class="rounded border-gray-300 text-primary-600 focus:ring-primary-500 mr-3">
+                                <span class="text-sm text-gray-700">Hot Stone (+$25)</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" class="rounded border-gray-300 text-primary-600 focus:ring-primary-500 mr-3">
+                                <span class="text-sm text-gray-700">Cool Therapy (+$20)</span>
+                            </label>
+                            <label class="flex items-center">
+                                <input type="checkbox" class="rounded border-gray-300 text-primary-600 focus:ring-primary-500 mr-3">
+                                <span class="text-sm text-gray-700">Sound Healing (+$30)</span>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">Special Requests or Health Concerns</label>
+                        <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="Please let us know about any health conditions, allergies, or specific areas of concern..."></textarea>
+                    </div>
+                    
+                    <div class="text-center">
+                        <button type="submit" class="bg-primary-600 text-white px-12 py-4 rounded-full text-lg font-semibold hover:bg-primary-700 transition-all transform hover:scale-105 shadow-lg">
+                            <i class="fas fa-calendar-check mr-2"></i>
+                            Request Appointment
+                        </button>
+                        <p class="text-sm text-gray-500 mt-4">We'll confirm your appointment within 24 hours</p>
+                    </div>
+                </form>
+                
+                <!-- Gift Certificates -->
+                <div class="border-t border-gray-200 mt-12 pt-8">
+                    <div class="text-center">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Give the Gift of Wellness</h3>
+                        <p class="text-gray-600 mb-6">Perfect for birthdays, holidays, or any special occasion</p>
+                        <button class="bg-secondary-500 text-gray-800 px-8 py-3 rounded-full font-semibold hover:bg-secondary-600 transition-colors">
+                            <i class="fas fa-gift mr-2"></i>
+                            Purchase Gift Certificate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: BookingSection -->
+
+    <!-- Blog/Resources -->
+    <!-- @COMPONENT: BlogSection [educational articles and resources] -->
+    <section id="blog" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-800 mb-4">
+                    Wellness <span class="text-primary-600">Resources</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Learn about reflexology benefits, self-care tips, and the latest wellness research
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: articles.map(article => ( -->
+                <article class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-xl transition-all fade-in">
+                    <!-- Illustration of reflexology pressure points on feet -->
+                    <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" alt="Reflexology pressure points diagram" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <i class="fas fa-calendar mr-2"></i>
+                            <span data-mock="true">March 15, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3" data-mock="true">How Reflexology Helps with Migraines</h3>
+                        <p class="text-gray-600 mb-4" data-mock="true">Discover the specific pressure points and techniques that can provide natural relief from chronic headaches and migraines.</p>
+                        <a href="#" class="text-primary-600 font-medium hover:text-primary-700 transition-colors">
+                            Read More <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-xl transition-all fade-in">
+                    <!-- Person doing self-foot massage at home -->
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" alt="Self-care foot massage techniques" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <i class="fas fa-calendar mr-2"></i>
+                            <span data-mock="true">March 10, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3" data-mock="true">DIY Foot Massage Techniques</h3>
+                        <p class="text-gray-600 mb-4" data-mock="true">Learn simple self-massage techniques you can do at home to maintain wellness between professional sessions.</p>
+                        <a href="#" class="text-primary-600 font-medium hover:text-primary-700 transition-colors">
+                            Read More <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </article>
+                
+                <article class="bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-xl transition-all fade-in">
+                    <!-- Scientific research books and studies about reflexology -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400" alt="Scientific research on reflexology benefits" class="w-full h-48 object-cover" />
+                    <div class="p-6">
+                        <div class="flex items-center text-sm text-gray-500 mb-3">
+                            <i class="fas fa-calendar mr-2"></i>
+                            <span data-mock="true">March 5, 2024</span>
+                        </div>
+                        <h3 class="text-xl font-semibold text-gray-800 mb-3" data-mock="true">Latest Research on Reflexology Benefits</h3>
+                        <p class="text-gray-600 mb-4" data-mock="true">Explore recent scientific studies that validate the effectiveness of reflexology for various health conditions.</p>
+                        <a href="#" class="text-primary-600 font-medium hover:text-primary-700 transition-colors">
+                            Read More <i class="fas fa-arrow-right ml-1"></i>
+                        </a>
+                    </div>
+                </article>
+                <!-- @END_MAP )) -->
+            </div>
+            
+            <div class="text-center mt-12 fade-in">
+                <a href="#" class="inline-flex items-center bg-primary-600 text-white px-8 py-4 rounded-full font-semibold hover:bg-primary-700 transition-all transform hover:scale-105">
+                    <i class="fas fa-book-open mr-2"></i>
+                    View All Articles
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: BlogSection -->
+
+    <!-- Testimonials -->
+    <!-- @COMPONENT: TestimonialsSection [client reviews and success stories] -->
+    <section id="testimonials" class="py-20 bg-gradient-to-br from-primary-50 to-accent-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-800 mb-4">
+                    What Our <span class="text-primary-600">Clients Say</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Real experiences from people who have transformed their wellness journey with us
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- @MAP: testimonials.map(testimonial => ( -->
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <blockquote class="text-gray-600 mb-6 italic leading-relaxed" data-mock="true">
+                        "After years of chronic foot pain from diabetes, I was skeptical about reflexology. But after just three sessions with Nafis, I noticed significant improvement. Now I sleep better and the pain is manageable. Truly life-changing!"
+                    </blockquote>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-primary-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-primary-600"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800" data-mock="true">Sarah Johnson</div>
+                            <div class="text-sm text-gray-500" data-mock="true">Regular Client, 6 months</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <blockquote class="text-gray-600 mb-6 italic leading-relaxed" data-mock="true">
+                        "As a nurse working 12-hour shifts, my feet and legs were constantly aching. Nafis's reflexology sessions have become my monthly reset. The deep tissue therapy is incredible - I leave feeling like I'm walking on clouds!"
+                    </blockquote>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-accent-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-accent-600"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800" data-mock="true">Michael Chen</div>
+                            <div class="text-sm text-gray-500" data-mock="true">Healthcare Professional</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all fade-in">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-xl">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <blockquote class="text-gray-600 mb-6 italic leading-relaxed" data-mock="true">
+                        "I was dealing with anxiety and insomnia for months. A friend recommended reflexology, and I'm so glad she did. The relaxation sessions have helped me manage stress naturally. I sleep through the night now!"
+                    </blockquote>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-full flex items-center justify-center mr-4">
+                            <i class="fas fa-user text-secondary-600"></i>
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800" data-mock="true">Emma Rodriguez</div>
+                            <div class="text-sm text-gray-500" data-mock="true">Marketing Executive</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+            
+            <!-- Review Statistics -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 fade-in">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-primary-600" data-mock="true">4.9</div>
+                    <div class="text-sm text-gray-600">Average Rating</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-accent-600" data-mock="true">150+</div>
+                    <div class="text-sm text-gray-600">Happy Clients</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-secondary-600" data-mock="true">500+</div>
+                    <div class="text-sm text-gray-600">Sessions Completed</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-coral-600" data-mock="true">98%</div>
+                    <div class="text-sm text-gray-600">Return Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: TestimonialsSection -->
+
+    <!-- FAQ Section -->
+    <!-- @COMPONENT: FAQSection [common questions and answers] -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-800 mb-4">
+                    Frequently Asked <span class="text-primary-600">Questions</span>
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Get answers to common questions about reflexology treatment
+                </p>
+            </div>
+            
+            <div class="space-y-6 fade-in">
+                <!-- @MAP: faqs.map(faq => ( -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                    <button class="faq-toggle w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+                        <h3 class="text-lg font-semibold text-gray-800" data-mock="true">Does reflexology hurt?</h3>
+                        <i class="fas fa-chevron-down text-primary-600 transform transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-8 pb-6">
+                        <p class="text-gray-600 leading-relaxed" data-mock="true">
+                            Reflexology should not be painful. You may experience some sensitivity in certain areas, which often indicates energy blockages or tension. Most clients find the treatment deeply relaxing and comfortable. We adjust pressure based on your comfort level and preferences.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                    <button class="faq-toggle w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+                        <h3 class="text-lg font-semibold text-gray-800" data-mock="true">How many sessions are needed to see results?</h3>
+                        <i class="fas fa-chevron-down text-primary-600 transform transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-8 pb-6">
+                        <p class="text-gray-600 leading-relaxed" data-mock="true">
+                            Results vary depending on your individual needs and health goals. Many clients notice immediate relaxation and stress relief after their first session. For chronic conditions, we typically recommend 4-6 sessions over 6-8 weeks to achieve optimal results. Maintenance sessions monthly or bi-monthly help sustain benefits.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                    <button class="faq-toggle w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+                        <h3 class="text-lg font-semibold text-gray-800" data-mock="true">Is reflexology safe for pregnant women?</h3>
+                        <i class="fas fa-chevron-down text-primary-600 transform transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-8 pb-6">
+                        <p class="text-gray-600 leading-relaxed" data-mock="true">
+                            Reflexology can be beneficial during pregnancy, especially for reducing swelling, back pain, and stress. However, we avoid certain pressure points during the first trimester and require medical clearance from your healthcare provider. Our prenatal reflexology sessions are specially adapted for expecting mothers' comfort and safety.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                    <button class="faq-toggle w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+                        <h3 class="text-lg font-semibold text-gray-800" data-mock="true">What should I expect during my first visit?</h3>
+                        <i class="fas fa-chevron-down text-primary-600 transform transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-8 pb-6">
+                        <p class="text-gray-600 leading-relaxed" data-mock="true">
+                            Your first visit includes a brief health consultation to understand your needs and any concerns. You'll remain fully clothed except for shoes and socks. The treatment takes place in a comfortable, private room with soothing music. After the session, we'll discuss your experience and recommend a treatment plan if appropriate.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-2xl overflow-hidden">
+                    <button class="faq-toggle w-full px-8 py-6 text-left flex items-center justify-between hover:bg-gray-100 transition-colors">
+                        <h3 class="text-lg font-semibold text-gray-800" data-mock="true">Can reflexology help with specific health conditions?</h3>
+                        <i class="fas fa-chevron-down text-primary-600 transform transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-8 pb-6">
+                        <p class="text-gray-600 leading-relaxed" data-mock="true">
+                            Reflexology supports the body's natural healing processes and can complement traditional medical treatment for various conditions including stress, anxiety, headaches, digestive issues, and circulation problems. While not a substitute for medical care, many clients report significant improvement in their symptoms and overall well-being.
+                        </p>
+                    </div>
+                </div>
+                <!-- @END_MAP )) -->
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: FAQSection -->
+
+    <!-- Contact Section -->
+    <!-- @COMPONENT: ContactSection [contact information and form] -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-800 mb-4">
+                    Get in <span class="text-primary-600">Touch</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Ready to start your wellness journey? We're here to answer your questions and help you book your appointment.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div class="fade-in">
+                    <div class="bg-white rounded-2xl p-8 shadow-lg h-full">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-8">Contact Information</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-primary-100 text-primary-600 w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-phone text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Phone</h4>
+                                    <p class="text-gray-600" data-mock="true">(555) 123-4567</p>
+                                    <p class="text-sm text-gray-500">Call or text for appointments</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-accent-100 text-accent-600 w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-envelope text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Email</h4>
+                                    <p class="text-gray-600" data-mock="true">info@nafisreflexology.com</p>
+                                    <p class="text-sm text-gray-500">We respond within 24 hours</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-secondary-100 text-secondary-600 w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Location</h4>
+                                    <p class="text-gray-600" data-mock="true">123 Wellness Way<br>Tranquil City, TC 12345</p>
+                                    <p class="text-sm text-gray-500">Private, peaceful setting</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-coral-100 text-coral-600 w-12 h-12 rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i class="fas fa-clock text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800 mb-1">Hours</h4>
+                                    <div class="text-gray-600" data-mock="true">
+                                        <p>Monday - Friday: 9:00 AM - 7:00 PM</p>
+                                        <p>Saturday: 9:00 AM - 5:00 PM</p>
+                                        <p>Sunday: 11:00 AM - 4:00 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Media -->
+                        <div class="mt-8 pt-8 border-t border-gray-200">
+                            <h4 class="font-semibold text-gray-800 mb-4">Follow Us</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-blue-500 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="bg-gradient-to-r from-purple-500 to-pink-500 text-white w-10 h-10 rounded-full flex items-center justify-center hover:opacity-80 transition-opacity">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="bg-red-500 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-red-600 transition-colors">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="fade-in">
+                    <div class="bg-white rounded-2xl p-8 shadow-lg h-full">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-8">Send Us a Message</h3>
+                        
+                        <form class="space-y-6" data-implementation="Handle form submission with validation">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">First Name</label>
+                                    <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="John">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-2">Last Name</label>
+                                    <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="Doe">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                <input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="john@example.com">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="(555) 123-4567">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                                <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent">
+                                    <option value="">Select a topic</option>
+                                    <option value="appointment">Appointment Inquiry</option>
+                                    <option value="services">Questions About Services</option>
+                                    <option value="gift">Gift Certificate</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea rows="6" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent" placeholder="How can we help you?"></textarea>
+                            </div>
+                            
+                            <button type="submit" class="w-full bg-primary-600 text-white py-4 rounded-lg text-lg font-semibold hover:bg-primary-700 transition-all transform hover:scale-105">
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: ContactSection -->
+
+    <!-- Footer -->
+    <!-- @COMPONENT: Footer [site footer with links and info] -->
+    <footer class="bg-gray-800 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold text-primary-300 mb-4">Nafis Reflexology</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        Professional foot reflexology services dedicated to your wellness and natural healing journey.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-primary-600 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-700 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="bg-primary-600 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-700 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="bg-primary-600 text-white w-10 h-10 rounded-full flex items-center justify-center hover:bg-primary-700 transition-colors">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#home" class="hover:text-primary-300 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-primary-300 transition-colors">About Reflexology</a></li>
+                        <li><a href="#services" class="hover:text-primary-300 transition-colors">Services</a></li>
+                        <li><a href="#booking" class="hover:text-primary-300 transition-colors">Book Appointment</a></li>
+                        <li><a href="#blog" class="hover:text-primary-300 transition-colors">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-primary-300 transition-colors">Relaxation Session</a></li>
+                        <li><a href="#" class="hover:text-primary-300 transition-colors">Deep Tissue Therapy</a></li>
+                        <li><a href="#" class="hover:text-primary-300 transition-colors">Meridian Balance</a></li>
+                        <li><a href="#" class="hover:text-primary-300 transition-colors">Gift Certificates</a></li>
+                        <li><a href="#" class="hover:text-primary-300 transition-colors">Group Sessions</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-3 text-gray-300">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone w-5 mr-3"></i>
+                            <span data-mock="true">(555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope w-5 mr-3"></i>
+                            <span data-mock="true">info@nafisreflexology.com</span>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt w-5 mr-3 mt-1"></i>
+                            <span data-mock="true">123 Wellness Way<br>Tranquil City, TC 12345</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p data-mock="true">&copy; 2024 Nafis Reflexology. All rights reserved. | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        (function() {
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('.mobile-menu-button');
+            const mobileMenu = document.querySelector('.mobile-menu');
+            
+            if (mobileMenuButton && mobileMenu) {
+                mobileMenuButton.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+            
+            // Smooth scrolling for navigation links
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                        // Close mobile menu if open
+                        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                            mobileMenu.classList.add('hidden');
+                        }
+                    }
+                });
+            });
+            
+            // Intersection Observer for fade-in animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+            
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+            
+            // FAQ Toggle functionality
+            const faqToggles = document.querySelectorAll('.faq-toggle');
+            faqToggles.forEach(toggle => {
+                toggle.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    
+                    if (content.classList.contains('hidden')) {
+                        content.classList.remove('hidden');
+                        icon.style.transform = 'rotate(180deg)';
+                    } else {
+                        content.classList.add('hidden');
+                        icon.style.transform = 'rotate(0deg)';
+                    }
+                });
+            });
+            
+            // Form submission handlers (mock implementation)
+            const forms = document.querySelectorAll('form');
+            forms.forEach(form => {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement actual form submission logic
+                    alert('Thank you for your message! We will get back to you within 24 hours.');
+                });
+            });
+        })();
+    </script>
+</body>
+</html>

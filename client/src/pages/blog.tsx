@@ -77,10 +77,11 @@ const Blog = () => {
                   className="hover:shadow-xl transition-shadow overflow-hidden"
                 >
                   <img
-                    src={post.imageUrl}
-                    alt={post.title}
-                    className="w-full h-64 object-cover"
-                  />
+                     src={post.imageUrl}
+                     alt={post.title}
+                     className="w-full h-64 object-cover"
+                     loading="lazy"
+                   />
                   <CardContent className="p-6">
                     <div className="flex items-center text-sm text-gray-500 mb-3">
                       <Badge className="bg-brand-pink-100 text-brand-pink-700 hover:bg-brand-pink-200 mr-3">
@@ -147,10 +148,11 @@ const Blog = () => {
                   className="hover:shadow-xl transition-shadow overflow-hidden"
                 >
                   <img
-                    src={post.imageUrl}
-                    alt={post.title}
-                    className="w-full h-48 object-cover"
-                  />
+                      src={post.imageUrl}
+                      alt={post.title}
+                      className="w-full h-48 object-cover"
+                      loading="lazy"
+                    />
                   <CardContent className="p-6">
                     <div className="flex items-center text-sm text-gray-500 mb-3">
                       <span>{post.category}</span>

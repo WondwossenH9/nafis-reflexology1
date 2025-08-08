@@ -5,7 +5,9 @@ import {
   insertBookingSchema, 
   insertContactMessageSchema,
   insertBlogPostSchema,
-  insertTestimonialSchema 
+  insertTestimonialSchema,
+  insertNewsletterSubscriberSchema,
+  insertGiftCertificateSchema 
 } from "@shared/schema";
 
 export async function registerRoutes(app: Express): Promise<Server> {
@@ -96,6 +98,56 @@ export async function registerRoutes(app: Express): Promise<Server> {
       res.json(testimonials);
     } catch (error) {
       res.status(500).json({ message: "Failed to fetch featured testimonials" });
+    }
+  });
+
+  // Newsletter
+  app.get("/api/newsletter", async (_req, res) => {
+    try {
+      const subs = await storage.getNewsletterSubscribers();
+      res.json(subs);
+    } catch (error) {
+      res.status(500).json({ message: "Failed to fetch subscribers" });
+    }
+  });
+
+  app.post("/api/newsletter", async (req, res) => {
+    try {
+      const validated = insertNewsletterSubscriberSchema.parse(req.body);
+      const sub = await storage.createNewsletterSubscriber(validated);
+      res.status(201).json(sub);
+    } catch (error) {
+      res.status(400).json({ message: "Invalid newsletter data" });
+    }
+  });
+
+  // Gift Certificates
+  app.get("/api/gift-certificates", async (_req, res) => {
+    try {
+      const all = await storage.getGiftCertificates();
+      res.json(all);
+    } catch (error) {
+      res.status(500).json({ message: "Failed to fetch gift certificates" });
+    }
+  });
+
+  app.get("/api/gift-certificates/:code", async (req, res) => {
+    try {
+      const gift = await storage.getGiftCertificateByCode(req.params.code);
+      if (!gift) return res.status(404).json({ message: "Gift certificate not found" });
+      res.json(gift);
+    } catch (error) {
+      res.status(500).json({ message: "Failed to fetch gift certificate" });
+    }
+  });
+
+  app.post("/api/gift-certificates", async (req, res) => {
+    try {
+      const payload = insertGiftCertificateSchema.parse(req.body);
+      const gift = await storage.createGiftCertificate({ ...payload });
+      res.status(201).json(gift);
+    } catch (error) {
+      res.status(400).json({ message: "Invalid gift certificate data" });
     }
   });
 

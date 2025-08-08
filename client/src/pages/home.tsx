@@ -1,6 +1,8 @@
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
 import HeroSection from "@/components/hero-section";
+import InstagramFeed from "@/components/instagram-feed";
+import VideoIntro from "@/components/video-intro";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -22,6 +24,9 @@ const Home = () => {
       {/* Hero Section */}
       <HeroSection />
 
+      {/* Video Intro Section */}
+      <VideoIntro />
+
       {/* About Preview Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -31,6 +36,7 @@ const Home = () => {
                 src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
                 alt="Foot pressure points therapy and reflexology chart"
                 className="rounded-xl shadow-lg w-full h-auto mb-8 lg:mb-0"
+                loading="lazy"
               />
             </div>
             <div>
@@ -96,6 +102,7 @@ const Home = () => {
                 src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250"
                 alt="Relaxation foot reflexology session"
                 className="w-full h-48 object-cover rounded-t-lg"
+                loading="lazy"
               />
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-4">
@@ -121,6 +128,7 @@ const Home = () => {
                 src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250"
                 alt="Deep tissue foot reflexology treatment"
                 className="w-full h-48 object-cover rounded-t-lg"
+                loading="lazy"
               />
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-4">
@@ -144,6 +152,7 @@ const Home = () => {
                 src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=400&h=250"
                 alt="Meridian-focused foot reflexology treatment"
                 className="w-full h-48 object-cover rounded-t-lg"
+                loading="lazy"
               />
               <CardContent className="p-6">
                 <div className="flex justify-between items-start mb-4">
@@ -210,6 +219,7 @@ const Home = () => {
                     src={post.imageUrl}
                     alt={post.title}
                     className="w-full h-48 object-cover rounded-t-lg"
+                    loading="lazy"
                   />
                   <CardContent className="p-6">
                     <div className="flex items-center text-sm text-gray-500 mb-3">
@@ -325,6 +335,9 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* Instagram Feed */}
+      <InstagramFeed />
 
       {/* CTA Section */}
       <section className="py-20 bg-gradient-to-r from-brand-pink-600 to-brand-pink-700">

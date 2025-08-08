@@ -15,22 +15,25 @@ const Footer = () => {
               Professional foot reflexology services focused on natural healing
               and wellness through ancient pressure point therapy.
             </p>
-            <div className="flex space-x-3">
+                        <div className="flex space-x-3">
               <a
-                href="#"
+                href="https://www.facebook.com/nafisreflexology"
                 className="text-gray-400 hover:text-brand-pink-400 transition-colors"
+                aria-label="Facebook"
               >
                 <Facebook className="h-5 w-5" />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/nafisreflexology"
                 className="text-gray-400 hover:text-brand-pink-400 transition-colors"
+                aria-label="Instagram"
               >
                 <Instagram className="h-5 w-5" />
               </a>
               <a
-                href="#"
+                href="https://www.youtube.com/@nafisreflexology"
                 className="text-gray-400 hover:text-brand-pink-400 transition-colors"
+                aria-label="YouTube"
               >
                 <Youtube className="h-5 w-5" />
               </a>

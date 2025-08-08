@@ -357,6 +357,21 @@ const Booking = () => {
                   </p>
                 </CardContent>
               </Card>
+
+              {/* Calendly Embed */}
+              <Card>
+                <CardContent className="p-0">
+                  <div className="h-[630px] w-full">
+                    <iframe
+                      title="Calendly Scheduling"
+                      src="https://calendly.com/your-business/60min?hide_gdpr_banner=1"
+                      width="100%"
+                      height="100%"
+                      frameBorder="0"
+                    />
+                  </div>
+                </CardContent>
+              </Card>
             </div>
           </div>
         </div>

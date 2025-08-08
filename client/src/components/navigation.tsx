@@ -2,20 +2,27 @@ import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
-import { Menu } from "lucide-react";
+import { Menu, Contrast, Type } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
+import { useAccessibility } from "@/hooks/use-accessibility";
 
 const Navigation = () => {
   const [location] = useLocation();
   const [isOpen, setIsOpen] = useState(false);
 
+  const { t, lang, setLang } = useI18n();
+  const { toggleHighContrast, toggleLargeFont } = useAccessibility();
+
   const navItems = [
-    { name: "Home", href: "/" },
-    { name: "About", href: "/about" },
-    { name: "Services", href: "/services" },
-    { name: "Blog", href: "/blog" },
-    { name: "Reviews", href: "/testimonials" },
-    { name: "FAQ", href: "/faq" },
-    { name: "Contact", href: "/contact" },
+    { name: t("nav_home"), href: "/" },
+    { name: t("nav_about"), href: "/about" },
+    { name: t("nav_services"), href: "/services" },
+    { name: t("nav_blog"), href: "/blog" },
+    { name: t("nav_reviews"), href: "/testimonials" },
+    { name: t("nav_faq"), href: "/faq" },
+    { name: t("nav_contact"), href: "/contact" },
+    { name: t("nav_shop"), href: "/shop" },
+    { name: t("nav_portal"), href: "/portal" },
   ];
 
   const isActive = (href: string) => {
@@ -37,7 +44,7 @@ const Navigation = () => {
           </div>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-6">
             {navItems.map((item) => (
               <Link key={item.name} href={item.href}>
                 <a
@@ -51,9 +58,26 @@ const Navigation = () => {
                 </a>
               </Link>
             ))}
+            <div className="flex items-center gap-2">
+              <Button variant="ghost" size="icon" title="Toggle high contrast" onClick={toggleHighContrast}>
+                <Contrast className="h-4 w-4" />
+              </Button>
+              <Button variant="ghost" size="icon" title="Toggle large font" onClick={toggleLargeFont}>
+                <Type className="h-4 w-4" />
+              </Button>
+              <select
+                aria-label="Language selector"
+                value={lang}
+                onChange={(e) => setLang(e.target.value as any)}
+                className="text-sm border rounded px-2 py-1"
+              >
+                <option value="en">EN</option>
+                <option value="am">AM</option>
+              </select>
+            </div>
             <Link href="/booking">
               <Button className="bg-brand-pink-600 hover:bg-brand-pink-700 text-white px-6 py-2 rounded-full text-sm font-medium">
-                Book Now
+                {t("cta_book_now")}
               </Button>
             </Link>
           </div>
@@ -82,13 +106,26 @@ const Navigation = () => {
                       </a>
                     </Link>
                   ))}
+                  <div className="px-3 py-2 flex items-center gap-2">
+                    <select
+                      aria-label="Language selector"
+                      value={lang}
+                      onChange={(e) => setLang(e.target.value as any)}
+                      className="text-sm border rounded px-2 py-1 flex-1"
+                    >
+                      <option value="en">EN</option>
+                      <option value="am">AM</option>
+                    </select>
+                    <Button variant="outline" size="icon" onClick={toggleHighContrast}>HC</Button>
+                    <Button variant="outline" size="icon" onClick={toggleLargeFont}>A+</Button>
+                  </div>
                   <div className="px-3 py-2">
                     <Link href="/booking">
                       <Button 
                         className="w-full bg-brand-pink-600 hover:bg-brand-pink-700 text-white px-6 py-2 rounded-full text-sm font-medium"
                         onClick={() => setIsOpen(false)}
                       >
-                        Book Now
+                        {t("cta_book_now")}
                       </Button>
                     </Link>
                   </div>
